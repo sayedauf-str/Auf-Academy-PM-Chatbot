@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-pm-bg: #0f172a;
+  --color-pm-card: #1e293b;
+  --color-pm-border: #334155;
+  --color-pm-slate-500: #64748b;
+  --color-pm-blue-400: #60a5fa;
+  --color-pm-blue-600: #2563eb;
+  --color-pm-gold: #d4af37;
+}
+
+@layer base {
+  body {
+    @apply bg-pm-bg text-slate-100 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+  }
+
+  /* Improved Bubbles */
+  .professor-bubble {
+    @apply bg-pm-card border border-pm-border border-l-4 border-l-pm-blue-400 shadow-2xl rounded-tr-2xl rounded-br-2xl rounded-bl-2xl rounded-tl-sm;
+  }
+
+  .student-bubble {
+    @apply bg-[#111827] border border-[#334155] shadow-xl rounded-tl-2xl rounded-bl-2xl rounded-br-2xl rounded-tr-sm;
+  }
+
+  .markdown-body ul {
+    @apply list-disc list-inside mb-4;
+  }
+
+  .markdown-body ol {
+    @apply list-decimal list-inside mb-4;
+  }
+
+  .markdown-body p {
+    @apply mb-4 leading-relaxed;
+  }
+
+  .link-suggestion {
+    @apply text-pm-blue-400 text-sm border-b border-dashed border-pm-blue-400/50 hover:border-pm-blue-400 transition-all inline-block pb-0.5 hover:bg-pm-blue-400/5 px-1 rounded;
+  }
+}
+

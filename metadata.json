@@ -1,0 +1,13 @@
+{
+  "name": "Auf Academy PM Chatbot",
+  "description": "A specialized Project Management educational chatbot for students and beginners at Auf Academy, strictly grounded in YouTube lecture materials.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "Gemini AI",
+    "Voice Chat",
+    "PDF Export",
+    "WhatsApp/Email Sharing"
+  ]
+}
